@@ -1,0 +1,28 @@
+h1 {
+  font-weight: 900;
+  font-size: 35px;
+  margin: 10px;
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+}
+
+.items-container {
+  text-align: left;
+}
+
+.kg-row {
+  margin: 10px 5px;
+}
+
+.kg-button {
+  min-width: 80px;
+}
+
+.todo-container {
+  max-width: 450px;
+  margin: auto;
+  padding: 20px;
+}
